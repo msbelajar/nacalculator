@@ -31,7 +31,7 @@
 
 <main class="flex flex-col p-2 w-full sm:w-md mx-auto justify-center">
   <div class="flex flex-col mx-auto items-center mt-7 mb-5">
-    <img alt="logo UHO" src="/uho.png" class="w-50" />
+    <img alt="logo UHO" src="/uho.png" class="w-40" />
     <h1 class="text-2xl font-bold">Kalkulator Nilai Akhir</h1>
     <h2 class="font-semibold">Universitas Halu Oleo</h2>
   </div>
@@ -52,7 +52,7 @@
         <input
           id="tugas"
           type="number"
-          class="w-25 border rounded p-2 text-center"
+          class="w-25 border rounded p-2 text-center text-xl"
           step="0.01"
           bind:value={tugas}
         />
@@ -63,7 +63,7 @@
           <input
             id="praktikum"
             type="number"
-            class="w-25 border rounded p-2 text-center"
+            class="w-25 border rounded p-2 text-center text-xl"
             step="0.01"
             bind:value={praktikum}
           />
@@ -84,13 +84,13 @@
         <input
           id="uas"
           type="number"
-          class="w-25 border rounded p-2 text-center"
+          class="w-25 border rounded p-2 text-center text-xl"
           step="0.01"
           bind:value={uas}
         />
       </div>
       <div class="flex justify-center">
-        <button class="px-6 py-2 text-white  rounded font-semibold bg-amber-400 hover:bg-amber-200 text-center">Hitung</button>
+        <button class="px-6 py-2 text-white  rounded font-semibold bg-amber-500 hover:bg-amber-100 text-center">Hitung</button>
       </div>
       <div class="my-2 flex justify-between items-center">
         <label for="na" class="font-bold text-xl">Nilai Akhir</label>
